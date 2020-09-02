@@ -26,9 +26,15 @@
   * Jeffery: 
      * Send Attachments
      * Access Attached Files
- * Plan to meet Thursday
+ * **Plan to meet Thursday**
   
 ## Wednesday September 2, 2020
 
-
+* Discussed sprint 1 requirements
+* Created issues to work on. 
+* **Goal before next meeting**: 
+  * Finish the systems features in the SRS
+  * Finish section 1 and 2 of SRS
+  * work on user stories
+* **Plan to meet Thursday at 3**
 
