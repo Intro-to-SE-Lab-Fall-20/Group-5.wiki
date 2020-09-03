@@ -21,7 +21,18 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 * A user composing an email will be able to send the email that was composed.
 
 ## Search Emails
+* As a user of potatomail, I need to be able to search through all my emails.
+
+### Acceptance Criteria
+* A user who has successfully logged in will be able to look through their emails.
+
 ## Forward Emails to Others
+* As a user of potatomail, I want to be able to forward my emails to others.
+
+### Acceptance Criteria
+* A user who has successfully logged in will have the ability to select an email to forward.
+* A user forwarding an email will be able to enter an email address to forward the email to.
+
 ## Send Attachments
 As a user of potatomail, I want to be able to send attachments as part of emails I send.
 
