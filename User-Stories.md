@@ -23,4 +23,8 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Search Emails
 ## Forward Emails to Others
 ## Send Attachments
+As a user of potatomail, I want to be able to send attachments as part of emails I send.
+
+### Acceptance Criteria
+* A user who has successfully logged in will be able to add attachments to an email when composing it. Attachments are sent with the email.
 
