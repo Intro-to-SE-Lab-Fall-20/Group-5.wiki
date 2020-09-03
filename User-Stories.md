@@ -13,6 +13,13 @@ As a user of potatomail, I want to be able to view emails I have sent and emails
 * A user who has successfully logged in will be able to view sent emails in an organized table.
 
 ## Compose, Edit and Send Emails
+As a user of potatomail, I want to be able to compose new emails, edit the content of the email, and send the email when I am finished.
+
+### Acceptance Criteria
+* A user who has successfully logged in will be able to compose new emails.
+* A user composing an email will be able to edit the text.
+* A user composing an email will be able to send the email that was composed.
+
 ## Search Emails
 ## Forward Emails to Others
 ## Send Attachments
