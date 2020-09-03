@@ -38,3 +38,11 @@
   * work on user stories
 * **Plan to meet Thursday at 3**
 
+## Thursday September 3, 2020
+
+* Looked over SRS document to determined what is left to be done. 
+* **Before next meeting:**
+  * Finish system features in the SRS
+  * Finish user stories
+* **Next meeting Friday after lab**
+ 
