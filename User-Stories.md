@@ -40,3 +40,14 @@ As a user of potatomail, I want to be able to send attachments as part of emails
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to add attachments to an email when composing it. Attachments are sent with the email.
 
+## Save Draft
+* As a user of potatomail, I want to be able to save emails being composed as a draft to edit or send later.
+
+### Acceptance Criteria
+* A user composing an email will be able to save the current email as a draft instead of sending it.
+
+## Edit Draft
+* As a user of potatomail, I want to be able to edit my saved drafts.
+
+### Acceptance Criteria
+* A user who has successfully logged in will be able to open saved drafts, opening a saved draft will start composing an email already containing the data of the draft. 
