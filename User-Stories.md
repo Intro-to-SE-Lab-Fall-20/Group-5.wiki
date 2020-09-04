@@ -50,4 +50,4 @@ As a user of potatomail, I want to be able to send attachments as part of emails
 * As a user of potatomail, I want to be able to edit my saved drafts.
 
 ### Acceptance Criteria
-* A user who has successfully logged in will be able to open saved drafts, opening a saved draft will start composing an email already containing the data of the draft. 
+* A user who has successfully logged in will be able to edit saved drafts, editing a saved draft will start composing an email already containing the data of the draft. 
