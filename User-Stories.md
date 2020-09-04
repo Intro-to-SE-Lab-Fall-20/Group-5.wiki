@@ -20,11 +20,12 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 * A user composing an email will be able to edit the text.
 * A user composing an email will be able to send the email that was composed.
 
-## Search Emails
-* As a user of potatomail, I need to be able to search through all my emails.
+## Sort Emails
+* As a user of potatomail, I need to be able to sort emails by search terms or flagged emails.
 
 ### Acceptance Criteria
-* A user who has successfully logged in will be able to look through their emails.
+* A user who has successfully logged in will be able to sort emails by a search term.
+* A user who has successfully logged in will be able to sort emails by which ones are flagged.
 
 ## Forward Emails to Others
 * As a user of potatomail, I want to be able to forward my emails to others.
