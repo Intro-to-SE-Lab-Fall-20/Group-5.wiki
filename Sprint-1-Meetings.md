@@ -1,4 +1,4 @@
-# Meetings
+# Sprint 1Meetings
 
 ## Friday August 28, 2020
 
@@ -45,4 +45,13 @@
   * Finish system features in the SRS
   * Finish user stories
 * **Next meeting Friday after lab**
+ 
+
+## Friday September 4, 2020
+
+* Posished up SRS document 
+* Edited User Stories 
+**Turned in SRS**
+
+
  
