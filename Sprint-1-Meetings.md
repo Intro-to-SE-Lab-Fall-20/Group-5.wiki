@@ -1,4 +1,4 @@
-# Sprint 1Meetings
+# Sprint 1 Meetings
 
 ## Friday August 28, 2020
 
@@ -18,12 +18,12 @@
      * Compose Email
      * Send Email
      * Reply to Emails
-  * Nick: _one will go to Jeffery_
-     * Save Draft
+  * Nick: 
      * Sort Inbox/Outbox
      * Change Password
      * Delete Email
   * Jeffery: 
+      * Save Draft
      * Send Attachments
      * Access Attached Files
  * **Plan to meet Thursday**
