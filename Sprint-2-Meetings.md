@@ -33,6 +33,6 @@
      * Save Draft
      * Edit Draft
 
-* Haley will be setting up hosting before next meeting
+* Haley will be setting up hosting 
 
 
