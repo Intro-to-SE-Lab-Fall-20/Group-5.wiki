@@ -51,3 +51,9 @@ Planned to divide up core features:
 * William is working on the python script for IMAP
 * Nick and Jeffery are working Authentication
 * William and Jeffery need to look at the sequence diagrams
+
+## Wednesday September 23, 2020
+* Authorization is waiting on Jeffery's Form
+* Receiving Emails is waiting on Williams IMAP python function
+* Users stories in the wiki need updating:
+
