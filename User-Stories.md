@@ -1,6 +1,23 @@
 ## Login
 As a user of potatomail, I want to be able to input my username and password to access my emails. 
 
+**Priority:** High
+
+**Risk:** High
+
+**Core Feature** 
+
+**Story Points:** 5
+
+### Task Breakdown:
+* Create a database to take user information
+* Create form to register, that includes text boxes for username, password, name.
+* The username cannot be the same as another username
+* Password must be at least 8 characters long with a special character
+* Create a submit button that when clicked will check if all the information is correct for registration
+* If Information is correct, bring user to the homepage, if not then bring them back to the registration for correction.
+* Add user info to database. 
+
 ### Acceptance Criteria 
 * A user who has entered their correct username and password combination will have the Homepage load. 
 * A user who has entered the incorrect username and password combination will have the error message: "Incorrect Username and Password Combination"
@@ -8,12 +25,37 @@ As a user of potatomail, I want to be able to input my username and password to 
 ## Access Emails
 As a user of potatomail, I want to be able to view emails I have sent and emails I have received.
 
+**Priority:** 5
+
+**Risk:** 4
+
+**Core Feature** 
+
+**Story Points:** 5
+
+### Task Breakdown:
+* Create form to registers a users outside email to the client, needs the email provider, and password.
+* The connected email must be verified with the provider. 
+* The emails will be received with IMAP
+* Create a python function to parse the received data from IMAP
+* Create a HTML Template to display the received emails
+
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to view received emails in an organized table. 
 * A user who has successfully logged in will be able to view sent emails in an organized table.
 
 ## Compose, Edit and Send Emails
 As a user of potatomail, I want to be able to compose new emails, edit the content of the email, and send the email when I am finished.
+
+**Priority:**
+
+**Risk:**
+
+**Core:** 
+
+**Story Points:**
+
+### Task Breakdown:
 
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to compose new emails.
@@ -23,12 +65,32 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Sort Emails
 * As a user of potatomail, I need to be able to sort emails by search terms or flagged emails.
 
+**Priority:**
+
+**Risk:**
+
+**Core:** 
+
+**Story Points:**
+
+### Task Breakdown:
+
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to sort emails by a search term.
 * A user who has successfully logged in will be able to sort emails by which ones are flagged.
 
 ## Forward Emails to Others
 * As a user of potatomail, I want to be able to forward my emails to others.
+
+**Priority:**
+
+**Risk:**
+
+**Core:** 
+
+**Story Points:**
+
+### Task Breakdown:
 
 ### Acceptance Criteria
 * A user who has successfully logged in will have the ability to select an email to forward.
@@ -37,17 +99,47 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Send Attachments
 As a user of potatomail, I want to be able to send attachments as part of emails I send.
 
+**Priority:**
+
+**Risk:**
+
+**Core:** 
+
+**Story Points:**
+
+### Task Breakdown:
+
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to add attachments to an email when composing it. Attachments are sent with the email.
 
 ## Save Draft
 * As a user of potatomail, I want to be able to save emails being composed as a draft to edit or send later.
 
+**Priority:**
+
+**Risk:**
+
+**Core:** 
+
+**Story Points:**
+
+### Task Breakdown:
+
 ### Acceptance Criteria
 * A user composing an email will be able to save the current email as a draft instead of sending it.
 
 ## Edit Draft
 * As a user of potatomail, I want to be able to edit my saved drafts.
+
+**Priority:**
+
+**Risk:**
+
+**Core:** 
+
+**Story Points:**
+
+### Task Breakdown:
 
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to edit saved drafts, editing a saved draft will start composing an email already containing the data of the draft. 
