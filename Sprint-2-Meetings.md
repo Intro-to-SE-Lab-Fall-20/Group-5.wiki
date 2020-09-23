@@ -55,5 +55,6 @@ Planned to divide up core features:
 ## Wednesday September 23, 2020
 * Authorization is waiting on Jeffery's Form
 * Receiving Emails is waiting on Williams IMAP python function
-* Users stories in the wiki need updating:
+* Users stories in the wiki need updating
+* Branches need reviewing before merging 
 
