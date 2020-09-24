@@ -47,13 +47,13 @@ As a user of potatomail, I want to be able to view emails I have sent and emails
 ## Compose, Edit and Send Emails
 As a user of potatomail, I want to be able to compose new emails, edit the content of the email, and send the email when I am finished.
 
-**Priority:**
+**Priority:** 5
 
-**Risk:**
+**Risk:** 5
 
-**Core:** 
+**Core Feature** 
 
-**Story Points:**
+**Story Points:** 5
 
 ### Task Breakdown:
 
@@ -65,13 +65,13 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Sort Emails
 * As a user of potatomail, I need to be able to sort emails by search terms or flagged emails.
 
-**Priority:**
+**Priority:** 3
 
-**Risk:**
+**Risk:** 3
 
 **Core:** 
 
-**Story Points:**
+**Story Points:** 3
 
 ### Task Breakdown:
 
