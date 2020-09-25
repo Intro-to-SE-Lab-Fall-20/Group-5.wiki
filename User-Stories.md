@@ -115,15 +115,17 @@ As a user of potatomail, I want to be able to send attachments as part of emails
 ## Save Draft
 * As a user of potatomail, I want to be able to save emails being composed as a draft to edit or send later.
 
-**Priority:**
+**Priority:** 5
 
-**Risk:**
+**Risk:** 5
 
-**Core:** 
+**Core Feature** 
 
-**Story Points:**
+**Story Points:** 2
 
 ### Task Breakdown:
+* Create a python coded framework/file (.py) that contains a function to help send emails.
+* If the user exits the email and doesn't send it, then IMAP protocol will be used to store the email until it is needed to be used and retrieved. 
 
 ### Acceptance Criteria
 * A user composing an email will be able to save the current email as a draft instead of sending it.
@@ -131,15 +133,19 @@ As a user of potatomail, I want to be able to send attachments as part of emails
 ## Edit Draft
 * As a user of potatomail, I want to be able to edit my saved drafts.
 
-**Priority:**
+**Priority:** 4
 
-**Risk:**
+**Risk:** 5
 
-**Core:** 
+**Core Feature** 
 
-**Story Points:**
+**Story Points:** 4
 
-### Task Breakdown:
+###Task Breakdown:
+* IMAP protocol will be used to collect the selected emails.
+* Make a python function to parse through the data collected.
+* Create a HTML template to display the data.
+* Collect new email message data from user through an email editing form containing the previous draft data.
 
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to edit saved drafts, editing a saved draft will start composing an email already containing the data of the draft. 
