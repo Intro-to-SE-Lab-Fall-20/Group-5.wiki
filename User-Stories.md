@@ -56,6 +56,10 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 **Story Points:** 5
 
 ### Task Breakdown:
+* Create form for user to write and compose email.
+* Allow user to edit the text they write in the form.
+* If the form is filled out, it can be sent.
+* The emails will be sent with SMTP.
 
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to compose new emails.
@@ -74,6 +78,9 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 **Story Points:** 3
 
 ### Task Breakdown:
+* User fills a form or presses a button to search by text or sort by flag.
+* HTML template will only display emails fitting the criteria.
+* Ending the sort will display the usual HTML template for received emails. 
 
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to sort emails by a search term.
