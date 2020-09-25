@@ -141,7 +141,7 @@ As a user of potatomail, I want to be able to send attachments as part of emails
 
 **Story Points:** 4
 
-###Task Breakdown:
+### Task Breakdown:
 * IMAP protocol will be used to collect the selected emails.
 * Make a python function to parse through the data collected.
 * Create a HTML template to display the data.
