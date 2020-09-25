@@ -89,15 +89,15 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Forward Emails to Others
 * As a user of potatomail, I want to be able to forward my emails to others.
 
-**Priority:**
+**Priority:** 3
 
-**Risk:**
+**Risk:** 2 
 
-**Core:** 
-
-**Story Points:**
+**Story Points:** 1
 
 ### Task Breakdown:
+* Edit SMTP file to allow the user to forward emails, which are basically a shortened send email command.
+* Add this into the view email box due to the button that allows us to forward emails will be inside viewing mail.
 
 ### Acceptance Criteria
 * A user who has successfully logged in will have the ability to select an email to forward.
@@ -106,15 +106,15 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Send Attachments
 As a user of potatomail, I want to be able to send attachments as part of emails I send.
 
-**Priority:**
+**Priority:** 4
 
-**Risk:**
+**Risk:** 4
 
-**Core:** 
+**Story Points:** 2
 
-**Story Points:**
-
-### Task Breakdown:
+### Task Breakdown: 
+* Create a function in the python file that allows the user to attach attachments to their emails
+* Sends the connected attachment with the email
 
 ### Acceptance Criteria
 * A user who has successfully logged in will be able to add attachments to an email when composing it. Attachments are sent with the email.
