@@ -25,9 +25,9 @@ As a user of potatomail, I want to be able to input my username and password to 
 ## Access Emails
 As a user of potatomail, I want to be able to view emails I have sent and emails I have received.
 
-**Priority:** 5
+**Priority:** High
 
-**Risk:** 4
+**Risk:** High
 
 **Core Feature** 
 
@@ -47,9 +47,9 @@ As a user of potatomail, I want to be able to view emails I have sent and emails
 ## Compose, Edit and Send Emails
 As a user of potatomail, I want to be able to compose new emails, edit the content of the email, and send the email when I am finished.
 
-**Priority:** 5
+**Priority:** High
 
-**Risk:** 5
+**Risk:** Medium
 
 **Core Feature** 
 
@@ -69,11 +69,10 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Sort Emails
 * As a user of potatomail, I need to be able to sort emails by search terms or flagged emails.
 
-**Priority:** 3
+**Priority:** Medium
 
-**Risk:** 3
+**Risk:** Medium
 
-**Core:** 
 
 **Story Points:** 3
 
@@ -89,11 +88,11 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Forward Emails to Others
 * As a user of potatomail, I want to be able to forward my emails to others.
 
-**Priority:** 3
+**Priority:** Medium 
 
-**Risk:** 2 
+**Risk:** High
 
-**Story Points:** 1
+**Story Points:** 3
 
 ### Task Breakdown:
 * Edit SMTP file to allow the user to forward emails, which are basically a shortened send email command.
@@ -106,9 +105,9 @@ As a user of potatomail, I want to be able to compose new emails, edit the conte
 ## Send Attachments
 As a user of potatomail, I want to be able to send attachments as part of emails I send.
 
-**Priority:** 4
+**Priority:** Medium
 
-**Risk:** 4
+**Risk:** High
 
 **Story Points:** 2
 
@@ -122,11 +121,10 @@ As a user of potatomail, I want to be able to send attachments as part of emails
 ## Save Draft
 * As a user of potatomail, I want to be able to save emails being composed as a draft to edit or send later.
 
-**Priority:** 5
+**Priority:** Low
 
-**Risk:** 5
+**Risk:** Low
 
-**Core Feature** 
 
 **Story Points:** 2
 
@@ -140,13 +138,11 @@ As a user of potatomail, I want to be able to send attachments as part of emails
 ## Edit Draft
 * As a user of potatomail, I want to be able to edit my saved drafts.
 
-**Priority:** 4
+**Priority:** Low
 
-**Risk:** 5
+**Risk:** Low
 
-**Core Feature** 
-
-**Story Points:** 4
+**Story Points:** 2
 
 ### Task Breakdown:
 * IMAP protocol will be used to collect the selected emails.
